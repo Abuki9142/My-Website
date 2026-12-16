@@ -13,7 +13,7 @@ const skills = [
   { name: "GitHub", level: "Code Collaboration", icon: "🐙" },
 ];
 
-
+// PROJECTS
 const projects = [
   {
     number: "01",
@@ -75,17 +75,16 @@ const projects = [
     github:
       "https://github.com/Abuki9142/-my-learning-journey/tree/main/AI%20Powered%20FullStack%20Application%20Development%20Course",
   },
-
-{
-  number: "07",
-  name: "OUR CAMPUS DESK",
-  description:
-    "A personal learning hub showcasing academic resources, programming notes, hands-on projects, and practical experience in full-stack and AI application development.",
-  tech: ["HTML", "CSS"],
-  status: "Learning",
-  github:
-    "https://github.com/Abuki9142/My-Website/tree/main/AI%20Powered%20OUR%20CAMPUSk%20DESK",
-},
+  {
+    number: "07",
+    name: "OUR CAMPUS DESK",
+    description:
+      "A personal learning hub showcasing academic resources, programming notes, hands-on projects, and practical experience in full-stack and AI application development.",
+    tech: ["HTML", "CSS"],
+    status: "Learning",
+    github:
+      "https://github.com/Abuki9142/My-Website/tree/main/AI%20Powered%20OUR%20CAMPUSk%20DESK",
+  },
 ];
 
 function App() {
@@ -175,6 +174,7 @@ function App() {
 
           </div>
 
+          {/* PROFILE CARD */}
           <div className="hero-visual">
             <div className="visual-glow"></div>
 
@@ -216,14 +216,6 @@ function App() {
                 <span>✦ 01</span>
               </div>
 
-            </div>
-
-            <div className="floating-tag tag-one">
-              ⚛ React
-            </div>
-
-            <div className="floating-tag tag-two">
-              {"{ }"} JavaScript
             </div>
           </div>
         </section>
@@ -410,30 +402,121 @@ function App() {
           </div>
         </section>
 
-        {/* CONTACT SECTION */}
-        <section className="section contact-section" id="contact">
+     
+{/* CONTACT SECTION */}
+<section className="section contact-section" id="contact">
 
-          <span className="section-label">05 / GET IN TOUCH</span>
+  <div className="section-heading">
+    <span className="section-label">05 / GET IN TOUCH</span>
 
-          <h2>
-            Have an idea? Let's <span>connect.</span>
-          </h2>
+     <h2>
+    Let's <span>Connect</span> & Collaborate.
+     </h2>
 
-          <p>
-            I'm always interested in learning, sharing ideas and
-            connecting with people in technology.
-          </p>
+    <p>
+      Available for Frontend Development, Full-Stack Development,
+      and AI-powered application projects or collaborative builds.
+    </p>
+  </div>
 
-        <a
-     href="mailto:abubekergetachew2@gmail.com"
-     className="btn primary-btn"
-    >
-    Send Me an Email ↗
-        </a>
+  <div className="contact-grid">
 
-    
+    {/* EMAIL */}
+    <div className="contact-card">
+      <span className="contact-icon">✉️</span>
+      <h3>Email</h3>
 
-        </section>
+      <p>abubekergetachew2@gmail.com</p>
+
+      <a href="mailto:abubekergetachew2@gmail.com">
+        Send Email ↗
+      </a>
+    </div>
+
+    {/* PHONE */}
+    <div className="contact-card">
+      <span className="contact-icon">📞</span>
+      <h3>Phone</h3>
+
+      <p>Your preferred public phone number</p>
+
+      <a href="tel:YOUR_PHONE_NUMBER">
+        Call Me ↗
+      </a>
+    </div>
+
+    {/* LINKEDIN */}
+    <div className="contact-card">
+      <span className="contact-icon">💼</span>
+      <h3>LinkedIn</h3>
+
+      <p>Connect professionally</p>
+
+      <a
+        href="YOUR_LINKEDIN_URL"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View LinkedIn ↗
+      </a>
+    </div>
+
+    {/* GITHUB */}
+    <div className="contact-card">
+      <span className="contact-icon">🐙</span>
+      <h3>GitHub</h3>
+
+      <p>@Abuki9142</p>
+
+      <a
+        href="https://github.com/Abuki9142"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View GitHub ↗
+      </a>
+    </div>
+
+    {/* TELEGRAM */}
+    <div className="contact-card">
+      <span className="contact-icon">✈️</span>
+      <h3>Telegram</h3>
+
+      <p>@abuki9548</p>
+
+      <a
+        href="https://t.me/abuki9548"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Message on Telegram ↗
+      </a>
+    </div>
+{/* INSTAGRAM */}
+<div className="contact-card">
+  <span className="contact-icon">📸</span>
+  <h3>Instagram</h3>
+
+  <p>@YOUR_INSTAGRAM_USERNAME</p>
+
+  <a
+    href="https://www.instagram.com/Uskuplu Ali/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    View Instagram ↗
+  </a>
+</div>
+  </div>
+
+
+
+  <p className="email-note">
+    Let's connect, collaborate and build something meaningful.
+  </p>
+
+</section>
+
 
       </main>
 
@@ -459,4 +542,3 @@ function App() {
 }
 
 export default App;
-
